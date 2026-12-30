@@ -5,12 +5,12 @@ I used openai/clip-vit-base-patch32.
 
 # Sample outputs
 
-(venv) sureshsecond@majji-vinay-kumar:~/End_to_end_projects_1/Video_Search_Engine$ python3 search_images.py index --folder ./images
+(venv) sureshsecond@majji-vinay-kumar:~/End_to_end_projects_1/Video_Search_Engine$ python3 search_images.py index --folder ./images \
 Loading weights: 100%|█████████████████████████████████████████████████████████████| 398/398 [00:00<00:00, 7605.65it/s]
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 Saved 19 images embeddings in image_index.npz
 
-(venv) sureshsecond@majji-vinay-kumar:~/End_to_end_projects_1/Video_Search_Engine$ python3 search_images.py search --query "flowers"
+(venv) sureshsecond@majji-vinay-kumar:~/End_to_end_projects_1/Video_Search_Engine$ python3 search_images.py search --query "flowers" \
 Loading weights: 100%|█████████████████████████████████████████████████████████████| 398/398 [00:00<00:00, 8446.84it/s]
 
 Query: 'flowers'
@@ -19,7 +19,7 @@ Query: 'flowers'
 3. score = 0.227  ->   ./images/butterfly_flower.jpeg
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 
-(venv) sureshsecond@majji-vinay-kumar:~/End_to_end_projects_1/Video_Search_Engine$ python3 search_images.py search --query "school bag"
+(venv) sureshsecond@majji-vinay-kumar:~/End_to_end_projects_1/Video_Search_Engine$ python3 search_images.py search --query "school bag" \
 Loading weights: 100%|████████████████████████████████████████████████████████████| 398/398 [00:00<00:00, 10028.55it/s]
 
 Query: 'school bag'
